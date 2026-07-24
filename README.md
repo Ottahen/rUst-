@@ -1,6 +1,6 @@
 # Writing a Linux Kernel Module in Rust for Kernel Access
 
-This guide provides a minimal, safe example of a Linux kernel module written in Rust using the official **Rust for Linux** project. The module runs in kernel space and demonstrates basic kernel access.
+This guide provides a minimal, safe example of a Linux kernel module written in Rust using the official **Rust for Linux** project. The module runs in kernel space and demonstrates basic kernel access. LET'S START.
 
 ## Prerequisites
 
